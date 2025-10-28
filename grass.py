@@ -7,7 +7,10 @@ class Grass:
         self.layer = layer
 
     def draw(self):
-        self.image.draw(400, 30)
+        if self.layer == 0:
+            self.image.draw(400, 30)
+        else:
+            self.image.draw(400, 10)
 
     def update(self):
         pass
